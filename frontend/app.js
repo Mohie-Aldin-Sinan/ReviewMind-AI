@@ -29,7 +29,37 @@ uploadZone.addEventListener("dragover", handleDragOver);
 uploadZone.addEventListener("dragleave", handleDragLeave);
 uploadZone.addEventListener("drop", handleDrop);
 
+// On GitHub Pages there is no backend, so the hosted copy shows a recorded analysis
+// instead. Local runs (any other hostname) keep calling the API.
+const REPLAY_MODE = window.location.hostname.endsWith("github.io");
+
+async function showRecordedAnalysis() {
+  setLoading(true);
+  try {
+    const response = await fetch("sample-analysis.json");
+    if (!response.ok) throw new Error("Recorded analysis not found.");
+    const analysis = await response.json();
+
+    latestAnalysis = analysis;
+    renderAnalysis(analysis);
+    exportButton.disabled = false;
+    setMessage(
+      `Showing a recorded analysis of ${analysis.review_count} reviews for ${analysis.product_name}. Run the backend locally to analyze your own reviews.`,
+      "success",
+    );
+  } catch (error) {
+    setMessage(error.message || "Could not load the recorded analysis.", "error");
+  } finally {
+    setLoading(false);
+  }
+}
+
 async function analyzeReviews() {
+  if (REPLAY_MODE) {
+    await showRecordedAnalysis();
+    return;
+  }
+
   const productName = productNameInput.value.trim();
   const rawText = reviewsInput.value.trim();
 
