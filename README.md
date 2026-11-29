@@ -2,6 +2,8 @@
 
 **Turn app-store reviews into a ranked, evidence-backed release plan.**
 
+[Dashboard with a recorded sample analysis](https://mohie-aldin-sinan.github.io/ReviewMind-AI/) · not a live service
+
 ReviewMind AI helps small product teams decide what to fix next. You paste or upload user reviews, the app cleans and de-duplicates them, Gemini groups them into issue categories, and a RICE model ranks the problems so the top of the list is the thing most worth fixing first. The output can be exported as a Markdown release plan.
 
 ---
