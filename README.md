@@ -103,15 +103,25 @@ cp .env.example .env             # add GEMINI_API_KEY
 python dev_server.py             # serves http://127.0.0.1:8000
 ```
 
-Then open `frontend/index.html` in your browser.
+Keep the server running. From the repository root, open `frontend/index.html` in your browser.
 
 **Demo workflow**
 
 1. Start the backend.
 2. Open `frontend/index.html`.
-3. Choose `datasets/mobile_app_reviews_sample.csv`, or paste reviews.
+3. Choose `datasets/mobile_app_reviews_sample.csv`, or paste reviews separated by blank lines.
 4. Select **Analyze Reviews**.
 5. Review the ranked priorities and select **Export Plan** for the Markdown release plan.
+
+**Recording a sample for the hosted demo**
+
+The hosted dashboard replays a saved analysis rather than calling the API. To refresh it, run the backend and then, from the repository root:
+
+```bash
+python record_sample.py datasets/mobile_app_reviews_sample.csv "Mobile App"
+```
+
+This writes `frontend/sample-analysis.json`. The page loads that file on GitHub Pages and shows it as a recorded sample.
 
 ## API
 
@@ -137,9 +147,11 @@ Keep the key in `backend/.env`, which is git-ignored. Never commit it.
 
 ## Tests
 
+From the repository root, with the backend requirements installed:
+
 ```bash
 pip install pytest
-pytest tests
+python -m pytest tests
 ```
 
 The suite covers the core backend logic, including the import, cleaning and scoring rules.
@@ -155,9 +167,11 @@ ReviewMind-AI/
 ├── frontend/
 │   ├── index.html        # dashboard
 │   ├── app.js            # import, analysis and export logic
+│   ├── sample-analysis.json  # recorded analysis for the hosted demo
 │   └── styles.css
 ├── datasets/
 │   └── mobile_app_reviews_sample.csv
+├── record_sample.py      # records an analysis to frontend/sample-analysis.json
 └── tests/
     └── test_backend_core.py
 ```
@@ -167,4 +181,5 @@ ReviewMind-AI/
 - Analysis quality depends on the model. Check the grouping against the source reviews before acting on it.
 - The RICE inputs are heuristics, not measurements. Use them to order a conversation, not as a precise forecast.
 - The sample dataset is small and illustrative.
-- The dashboard runs locally. It has no user accounts, storage or hosted deployment yet.
+- Live analysis runs locally against your own Gemini key. It has no user accounts or stored data.
+- The hosted dashboard on GitHub Pages shows one recorded analysis of the sample reviews. It doesn't call the model, and edits to its reviews don't change the result.
