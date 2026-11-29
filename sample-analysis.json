@@ -1,0 +1,195 @@
+{
+  "summary": "The app is experiencing critical issues with recurring checkout crashes and significant performance problems in areas like search, reports, and tab switching. Users also highlight a confusing onboarding experience with too many unexplained permission prompts, while appreciating the clean dashboard, fast spending summary, and responsive customer support.",
+  "sentiment": {
+    "positive": 3,
+    "neutral": 4,
+    "negative": 13
+  },
+  "issues": [
+    {
+      "title": "Recurring Checkout Crashes",
+      "category": "Crash",
+      "severity": "critical",
+      "frequency": 3,
+      "evidence": [
+        "The app crashes every time I tap checkout after adding my card.",
+        "I lost my cart after the app crashed during checkout.",
+        "Checkout crashed again after the latest update."
+      ],
+      "recommendation": "Urgently investigate and fix recurring checkout crashes, especially after updates, and implement cart persistence."
+    },
+    {
+      "title": "Performance Issues (Search, Reports, Tab Switching)",
+      "category": "Performance",
+      "severity": "high",
+      "frequency": 3,
+      "evidence": [
+        "Search results take a long time to load on mobile data.",
+        "The app freezes when switching between tabs.",
+        "search and reports are inconsistent."
+      ],
+      "recommendation": "Optimize performance for search, reports, and tab switching, particularly on mobile data and after push notifications."
+    },
+    {
+      "title": "Confusing Onboarding & Permission Prompts",
+      "category": "UX",
+      "severity": "medium",
+      "frequency": 4,
+      "evidence": [
+        "onboarding has too many permission prompts before I understand the value.",
+        "first-time setup instructions are confusing.",
+        "The app asks for location permission without explaining why it is needed.",
+        "onboarding should show examples before asking for account details."
+      ],
+      "recommendation": "Revise onboarding to clarify instructions, explain permission requests, and demonstrate value before asking for extensive details."
+    },
+    {
+      "title": "Login Loop/Profile Setup Failure",
+      "category": "Login",
+      "severity": "high",
+      "frequency": 1,
+      "evidence": [
+        "Login keeps sending me back to the welcome screen."
+      ],
+      "recommendation": "Investigate and fix login flow issues preventing profile setup."
+    },
+    {
+      "title": "Unclear Payment Failure Messages",
+      "category": "Payment",
+      "severity": "high",
+      "frequency": 1,
+      "evidence": [
+        "Payment failed twice but the app did not explain what went wrong."
+      ],
+      "recommendation": "Improve error messaging for payment failures to provide clear reasons and solutions."
+    },
+    {
+      "title": "Insufficient Notification Control",
+      "category": "UX",
+      "severity": "medium",
+      "frequency": 2,
+      "evidence": [
+        "Notifications are too frequent and I cannot find a simple way to turn off promotional alerts.",
+        "I need more control over frequency and categories."
+      ],
+      "recommendation": "Implement granular control for notification frequency and types."
+    }
+  ],
+  "feature_requests": [
+    "Export options for reports",
+    "Dark mode",
+    "More control over push reminder frequency and categories",
+    "Saved filters"
+  ],
+  "positive_signals": [
+    "Clean dashboard and fast spending summary",
+    "Responsive customer support",
+    "Great design and easy navigation",
+    "Helpful push reminders",
+    "Fast, simple, and reliable for daily updates",
+    "Useful home screen"
+  ],
+  "prioritized_issues": [
+    {
+      "title": "Confusing Onboarding & Permission Prompts",
+      "category": "UX",
+      "severity": "medium",
+      "frequency": 4,
+      "evidence": [
+        "onboarding has too many permission prompts before I understand the value.",
+        "first-time setup instructions are confusing.",
+        "The app asks for location permission without explaining why it is needed.",
+        "onboarding should show examples before asking for account details."
+      ],
+      "recommendation": "Revise onboarding to clarify instructions, explain permission requests, and demonstrate value before asking for extensive details.",
+      "reach": 20,
+      "impact": 3,
+      "confidence": 97,
+      "effort": 2,
+      "rice_score": 29.1
+    },
+    {
+      "title": "Performance Issues (Search, Reports, Tab Switching)",
+      "category": "Performance",
+      "severity": "high",
+      "frequency": 3,
+      "evidence": [
+        "Search results take a long time to load on mobile data.",
+        "The app freezes when switching between tabs.",
+        "search and reports are inconsistent."
+      ],
+      "recommendation": "Optimize performance for search, reports, and tab switching, particularly on mobile data and after push notifications.",
+      "reach": 15,
+      "impact": 4,
+      "confidence": 84,
+      "effort": 3,
+      "rice_score": 16.8
+    },
+    {
+      "title": "Recurring Checkout Crashes",
+      "category": "Crash",
+      "severity": "critical",
+      "frequency": 3,
+      "evidence": [
+        "The app crashes every time I tap checkout after adding my card.",
+        "I lost my cart after the app crashed during checkout.",
+        "Checkout crashed again after the latest update."
+      ],
+      "recommendation": "Urgently investigate and fix recurring checkout crashes, especially after updates, and implement cart persistence.",
+      "reach": 15,
+      "impact": 5,
+      "confidence": 84,
+      "effort": 5,
+      "rice_score": 12.6
+    },
+    {
+      "title": "Insufficient Notification Control",
+      "category": "UX",
+      "severity": "medium",
+      "frequency": 2,
+      "evidence": [
+        "Notifications are too frequent and I cannot find a simple way to turn off promotional alerts.",
+        "I need more control over frequency and categories."
+      ],
+      "recommendation": "Implement granular control for notification frequency and types.",
+      "reach": 10,
+      "impact": 3,
+      "confidence": 71,
+      "effort": 2,
+      "rice_score": 10.65
+    },
+    {
+      "title": "Login Loop/Profile Setup Failure",
+      "category": "Login",
+      "severity": "high",
+      "frequency": 1,
+      "evidence": [
+        "Login keeps sending me back to the welcome screen."
+      ],
+      "recommendation": "Investigate and fix login flow issues preventing profile setup.",
+      "reach": 5,
+      "impact": 4,
+      "confidence": 58,
+      "effort": 3,
+      "rice_score": 3.87
+    },
+    {
+      "title": "Unclear Payment Failure Messages",
+      "category": "Payment",
+      "severity": "high",
+      "frequency": 1,
+      "evidence": [
+        "Payment failed twice but the app did not explain what went wrong."
+      ],
+      "recommendation": "Improve error messaging for payment failures to provide clear reasons and solutions.",
+      "reach": 5,
+      "impact": 4,
+      "confidence": 58,
+      "effort": 4,
+      "rice_score": 2.9
+    }
+  ],
+  "product_name": "Mobile App",
+  "review_count": 20,
+  "mode": "gemini"
+}
