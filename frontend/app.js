@@ -41,6 +41,8 @@ async function showRecordedAnalysis() {
     const analysis = await response.json();
 
     latestAnalysis = analysis;
+    reviewCount.textContent = analysis.review_count;
+    reviewSource.textContent = "Recorded sample";
     renderAnalysis(analysis);
     exportButton.disabled = false;
     setMessage(
